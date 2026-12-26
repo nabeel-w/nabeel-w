@@ -20,9 +20,11 @@ A black box over a name doesn't remove the name. Anonify does. The AI suggests w
 
 | Stage | What it is |
 | :-- | :-- |
+| **[Assessor Agent](https://nabeel-portfolio-nu.vercel.app/work/assessor-agent)** | Helps security assessors on their own computer, keeps everything encrypted and leaves every decision to a person. TypeScript, Bun, SQLite. [Code](https://github.com/uprez-net/assessor-agent) |
 | **[This portfolio](https://github.com/nabeel-w/Nabeel-Portfolio)** | Rain in five languages, a character you can see through, and its own CMS. Next.js, three.js, Prisma |
-| **[CodeSpace](https://github.com/nabeel-w/Code-Space)** | Write and run code in the browser, inside a container with every runtime it needs. Node.js, React, Docker |
-| **[Anonify, the original](https://github.com/nabeel-w/Anonify)** | The prototype that made version two necessary. Python, Flask, spaCy |
+| **[TapUp](https://nabeel-portfolio-nu.vercel.app/work/tapup)** | Drop your files, and each one gets tags so you can find it by what it is about. Next.js, Google Cloud, Redis, PostgreSQL |
+| **[CodeSpace](https://nabeel-portfolio-nu.vercel.app/work/code-space)** | Write and run code in the browser, inside a container with every runtime it needs. Node.js, React, Docker |
+| **[Anonify, the original](https://nabeel-portfolio-nu.vercel.app/work/anonify-original)** | The prototype that made version two necessary. Python, Flask, spaCy. [Code](https://github.com/nabeel-w/Anonify) |
 | **Uprez** | Paperwork for companies going public, with several AI agents. Next.js, LangGraph, Gemini, Redis |
 | **Propure** | Real estate research with several AI agents. Node.js, Pinecone, OpenAI, PostgreSQL |
 | **Struxo / BuildPayz** | Payments that are released when a building milestone is done. TypeScript, Prisma, BullMQ |

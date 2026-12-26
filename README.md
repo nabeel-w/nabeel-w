@@ -6,7 +6,7 @@ I'm a full-stack software engineer from Kolkata, mostly on the back end. I work 
 
 ## Character select
 
-<img src="assets/select.svg" width="100%" alt="Character select: Nabeel sits cross-legged and plays guitar. Health 100. Coffee 80, needs a refill. Hype 100, always full. Special move: RAG pipeline hadouken. Home stage: Kolkata, India. Next stage: Ilmenau, Germany. Current boss: production bugs at 3 AM. Locked: eight hours of sleep.">
+<img src="assets/select.svg" width="100%" alt="Character select: Nabeel sits cross-legged and plays guitar. Health 100. Coffee 80, refill soon. Hype 100, always full. Special move: RAG pipeline hadouken. Home stage: Kolkata, India. Next stage: Ilmenau, Germany. Current boss: production bugs at 3 AM. Locked: eight hours of sleep.">
 
 ## Stage 1: Anonify 2.0
 
@@ -18,7 +18,7 @@ A black box over a name doesn't remove the name. Anonify does. The AI suggests w
 
 ## More stages
 
-| | |
+| Stage | What it is |
 | :-- | :-- |
 | **[This portfolio](https://github.com/nabeel-w/Nabeel-Portfolio)** | Rain in five languages, a character you can see through, and its own CMS. Next.js, three.js, Prisma |
 | **[CodeSpace](https://github.com/nabeel-w/Code-Space)** | Write and run code in the browser, inside a container with every runtime it needs. Node.js, React, Docker |
@@ -29,7 +29,7 @@ A black box over a name doesn't remove the name. Anonify does. The AI suggests w
 
 ## Inventory
 
-| | |
+| When | What I reach for |
 | :-- | :-- |
 | **Every day** | TypeScript, Node.js, Next.js, React, PostgreSQL, Prisma |
 | **For AI** | LangGraph, OpenAI, Gemini, Pinecone |

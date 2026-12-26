@@ -29,11 +29,7 @@ A black box over a name doesn't remove the name. Anonify does. The AI suggests w
 
 ## Inventory
 
-| When | What I reach for |
-| :-- | :-- |
-| **Every day** | TypeScript, Node.js, Next.js, React, PostgreSQL, Prisma |
-| **For AI** | LangGraph, OpenAI, Gemini, Pinecone |
-| **To keep it running** | Docker, Redis, BullMQ |
-| **When the level needs it** | Python, SQL, C++ |
+<!-- Logos: Simple Icons (CC0), gilbarbara/logos (CC0) and Lobe Icons (MIT). The bull is home-made. -->
+<img src="assets/inventory.svg" width="100%" alt="Inventory: TypeScript, JavaScript, Python, C++, Node.js, Next.js, React, Redux, Tailwind, Flask, PostgreSQL, Prisma, Redis, BullMQ, Docker, OpenAI, Gemini, LangGraph, Pinecone and Google Cloud">
 
 <a href="https://nabeel-portfolio-nu.vercel.app"><img src="assets/run.svg" width="100%" alt="Insert coin to continue: the character runs on to nabeel-portfolio-nu.vercel.app"></a>
